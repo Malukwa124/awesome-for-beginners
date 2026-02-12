@@ -272,7 +272,7 @@
             "technologies": [
                 "Go"
             ],
-            "description": "A tool for building, changing, and versioning infrastructure safely and efficiently."
+            "description": "An open-source tool to manage and version your infrastructure safely."
         },
         {
             "name": "TiDB",
